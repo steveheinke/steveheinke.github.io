@@ -560,3 +560,6 @@ Past research indicates deviations from normative belief updating. Based on cogn
 ---
 
 
+
+<script data-goatcounter="https://steveheinke.goatcounter.com/count"
+        async src="https://gc.zgo.at/count.js"></script>
